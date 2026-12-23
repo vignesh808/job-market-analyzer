@@ -1,0 +1,41 @@
+job_id,title,company,location,experience,salary,skills,contact_email
+J001,Full Stack Developer,Sample Company 2,Cochin,Fresher,24k-40k per month,"Git, Java, spring-boot, SQL",hr@example1.com
+J002,Java Developer,Sample Company 9,Kochi,3+ years,₹6L to ₹9L,"Java, REST API, Hibernate, Git, SQL, Spring Boot",hr@example2.com
+J003,Java Developer,Sample Company 4,Kochi,2 to 4 years,₹6L to ₹8L,"SQL, Java, REST APIs, Hibernate",hr@example3.com
+J004,Frontend Developer,Sample Company 7,Kochi,3+ years,Not disclosed,Git | HTML | CSS,hr@example4.com
+J005,Full Stack Developer,Sample Company 5,Remote,3+ years,7-8 LPA,"Git, JS, Java, SQL",hr@example5.com
+J006,Java Developer,Sample Company 2,Remote,2 to 4 years,Not disclosed,Hibernate | SQL | Git,hr@example6.com
+J007,Java Developer,Sample Company 9,Hyderabad,2 to 4 years,48k-56k per month,SQL | Spring Boot | REST API | Git,hr@example7.com
+J008,Data Analyst,Sample Company 1,Kochi,2 to 4 years,₹5L to ₹7L,"Power BI, SQL, Python, Excel",hr@example8.com
+J009,Data Analyst,Sample Company 2,Cochin,2 to 4 years,"Rs. 6,00,000 - 7,00,000 PA",Excel; Pandas; Python; PowerBI; SQL,hr@example9.com
+J010,Data Analyst,Sample Company 1,Bangalore,3+ years,Not disclosed,"Python, Excel, Power BI",hr@example10.com
+J011,Frontend Developer,Sample Company 2,Kochi,2 to 4 years,₹6L to ₹8L,CSS; ReactJS; HTML; Git; JS,hr@example11.com
+J012,Java Developer,Sample Company 12,Hyderabad,3+ years,7-10 LPA,Hibernate; SQL; Git; REST API; Java,hr@example12.com
+J013,Python Developer,Sample Company 8,Chennai,5-7 Years,Not disclosed,Django; SQL; Python; REST APIs,careers[at]example.com
+J014,Java Developer,Sample Company 4,Remote,1-3 yrs,4-5 LPA,"SQL, Git, Hibernate",hr@example14.com
+J015,Frontend Developer,Sample Company 8,Kochi,Fresher,"Rs. 4,00,000 - 7,00,000 PA",React.js | CSS | HTML | javascript,hr@example15.com
+J016,Data Analyst,Sample Company 10,Remote,0-1 years,"Rs. 4,00,000 - 7,00,000 PA",Excel | Python | Pandas | SQL | Power BI,hr@example16.com
+J017,Full Stack Developer,Sample Company 5,Cochin,2 to 4 years,5-6 LPA,"spring-boot, javascript, React, Java",hr@example17.com
+J018,Full Stack Developer,Sample Company 9,Kochi,2 to 4 years,"Rs. 6,00,000 - 9,00,000 PA",Spring Boot | SQL | javascript | Git,hr@example18.com
+J019,Python Developer,Sample Company 1,Cochin,5-7 Years,Not disclosed,"Python, Git, REST API, SQL, Django",hr@example19.com
+J020,Frontend Developer,Sample Company 8,Remote,3+ years,₹6L to ₹9L,JavaScript; Git; HTML; ReactJS,hr@example20.com
+J021,Python Developer,Sample Company 2,Cochin,Fresher,₹4L to ₹6L,"REST APIs, SQL, Git",hr@example21.com
+J022,Data Analyst,Sample Company 7,Remote,0-1 years,4-5 LPA,"SQL, Excel, Python",hr@example22.com
+J023,Frontend Developer,Sample Company 9,Remote,5-7 Years,₹9L to ₹10L,ReactJS | Git | HTML | CSS | JavaScript,hr@example23.com
+J024,Data Analyst,Sample Company 7,Hyderabad,Fresher,"Rs. 3,00,000 - 5,00,000 PA","Python, Power BI, SQL, Excel, Pandas",hr@example24.com
+J025,Data Analyst,Sample Company 5,Bengaluru,5-7 Years,8-10 LPA,Pandas | PowerBI | Excel,hr@example25.com
+J026,Java Developer,Sample Company 12,Cochin,3+ years,Not disclosed,"Java, REST API, SpringBoot, Hibernate, Git",careers[at]example.com
+J027,Java Developer,Sample Company 1,Hyderabad,3+ years,₹6L to ₹8L,SQL | Java | SpringBoot | REST APIs,hr@example27.com
+J028,Java Developer,Sample Company 9,Pune,Fresher,32k-56k per month,Java; REST API; SpringBoot,hr@example28.com
+J029,Python Developer,Sample Company 7,Kochi,0-1 years,₹3L to ₹4L,Django; REST APIs; Git; Python,hr@example29.com
+J030,Java Developer,Sample Company 8,Bengaluru,2 to 4 years,₹5L to ₹6L,Hibernate; Git; SQL,hr@example30.com
+J031,Full Stack Developer,Sample Company 9,Cochin,2 to 4 years,₹5L to ₹7L,SQL | SpringBoot | JavaScript | Java | Git,hr@example31.com
+J032,Frontend Developer,Sample Company 9,Kochi,1-3 yrs,Not disclosed,javascript | Git | ReactJS | CSS | HTML,hr@example32.com
+J033,Python Developer,Sample Company 12,Cochin,3+ years,Not disclosed,SQL; Git; Python; Django,hr@example33.com
+J034,Java Developer,Sample Company 11,Cochin,5-7 Years,Not disclosed,"Java, SpringBoot, SQL",hr@example34.com
+J035,Data Analyst,Sample Company 4,Remote,1-3 yrs,"Rs. 4,00,000 - 7,00,000 PA",Python; PowerBI; Pandas; Excel,hr@example35.com
+J036,Data Analyst,Sample Company 3,Bengaluru,1-3 yrs,Not disclosed,"Python, Power BI, Excel, SQL",hr@example36.com
+J037,Data Analyst,Sample Company 8,Bangalore,5-7 Years,72k-88k per month,"Power BI, Excel, Pandas",hr@example37.com
+J038,Python Developer,Sample Company 4,Cochin,3+ years,56k-72k per month,"SQL, Python, Django",hr@example38.com
+J039,Java Developer,Sample Company 8,Pune,5-7 Years,72k-80k per month,Spring Boot | REST APIs | SQL,careers[at]example.com
+J040,Java Developer,Sample Company 6,Chennai,1-3 yrs,4-6 LPA,Java | Git | REST APIs | SpringBoot,hr@example40.com
